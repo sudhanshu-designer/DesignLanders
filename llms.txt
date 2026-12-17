@@ -1,0 +1,52 @@
+# DesignLanders
+
+> DesignLanders designs and builds high-converting Shopify stores and Shopify landing pages for DTC brands. CRO-first, AI-accelerated, founder-led. 500+ projects, 300+ landing pages.
+
+DesignLanders is a founder-led Shopify design and development studio run by Sudhanshu Batra. We design and build high-converting Shopify landing pages, full Shopify stores and CRO revamps for direct-to-consumer e-commerce brands worldwide.
+
+Key facts:
+- 500+ Projects delivered
+- 300+ Landing pages crafted
+- 100% Job success score on Upwork
+- 9+ Years building on Shopify
+- Founder: Sudhanshu Batra, certified Replo developer, Top Rated on Upwork
+- The founder, Sudhanshu Batra, previously worked at Etraffic Webexpert (Lead Web Designer, nearly six years) and Distacart (Shopify Developer)
+- AI-accelerated workflow: Claude, ChatGPT, Claude Code, Codex, Lovable, Figma
+- Contact: WhatsApp +91 98122 33237, email sudhanshubatra.designer@gmail.com, booking https://calendly.com/sudhanshubatra-designer/quick-meeting
+
+## Pages
+
+- [Home](https://designlanders.com/): overview, work by niche, reviews, pricing, booking
+- [Work](https://designlanders.com/work/): all 22 portfolio projects, filterable by niche
+- [Services & Pricing](https://designlanders.com/services/): services, fixed-price plans, process, comparison
+- [About](https://designlanders.com/about/): company story and founder Sudhanshu Batra
+- [FAQ](https://designlanders.com/faq/): pricing, timelines, Shopify builds, AI use
+- [Contact](https://designlanders.com/contact/): WhatsApp, email and calendar booking
+- [Full detail for LLMs](https://designlanders.com/llms-full.txt)
+
+## Services
+
+- High-converting landing pages: Offer, advertorial, listicle and PDP-style Shopify pages, designed around one goal: turning paid traffic into orders.
+- Shopify stores from scratch: Homepage, product, collection and cart, designed in Figma and built as a fast, on-brand store your team can actually manage.
+- CRO revamps of existing stores: Sticky add to cart, bundles, upsells, trust stacks and cleaner product pages, prioritised by what lifts revenue first.
+- Figma to Shopify: Already have designs? We turn them into pixel-accurate, responsive pages with custom Liquid where the builder runs out.
+- Bundles, subscriptions & upsells: Bundle builders, subscription offers, cart drawers and post-purchase upsells wired up with Rebuy, Monster Cart and friends.
+- Speed & mobile fixes: Responsive bugs, slow pages and broken sections cleaned up, so the 80% of shoppers on mobile get the experience they deserve.
+
+## Pricing (USD, fixed)
+
+- Basic (One landing page): $199
+- Advanced (One landing page): $299
+- Store CRO revamp (Upgrade your existing store): $999
+- Store from scratch (Full Shopify build): $1,999
+- Strategy call: free, 30 minutes
+
+## Featured niches (DesignLanders works across almost every DTC category; these are examples)
+
+- [Supplements & Wellness](https://designlanders.com/niches/supplements-wellness/): Calm Comeback, WonderNest, MyoMaster, NUDAY
+- [Food & Beverage](https://designlanders.com/niches/food-beverage/): VITAL
+- [Beauty, Skincare & Fragrance](https://designlanders.com/niches/beauty-fragrance/): Elluma, Sugar Baby Skincare, 11 Perfumes
+- [Apparel & Footwear](https://designlanders.com/niches/apparel-footwear/): HAY Clothing, SUAV, Pixie Lane
+- [Jewellery & Accessories](https://designlanders.com/niches/jewellery-accessories/): D.Louise, Gems Mantra
+- [Tech & Electronics](https://designlanders.com/niches/tech-electronics/): Njord Gear Co., Loop Earplugs, PowerPointX
+- [Home, Lifestyle, Gifts & Pets](https://designlanders.com/niches/home-lifestyle-pets/): TOMO Bottle, BOLDE Bottle, AutoArtory, The Glitter Store, The Offline Game, Valentino Pet Paws

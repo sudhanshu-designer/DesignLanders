@@ -1,0 +1,289 @@
+# DesignLanders: full reference
+
+> DesignLanders designs and builds high-converting Shopify stores and Shopify landing pages for DTC brands. CRO-first, AI-accelerated, founder-led. 500+ projects, 300+ landing pages.
+
+## Portfolio
+
+### Calm Comeback
+- Niche: Supplements & Wellness
+- Type: Store optimisation (Store improvements)
+- Built with: Shopify
+- Case study: https://designlanders.com/work/calm-comeback/
+- Summary: A playful, high-energy store for a stress-support amino and electrolyte mix built for weekend mornings.
+- What we did: Store updates that keep the bold brand voice front and centre; Benefit-led sections that explain the formula fast; Offer and bundle presentation
+
+### WonderNest
+- Niche: Supplements & Wellness
+- Type: Shopify store (Store from scratch + Figma design)
+- Built with: Figma, Shopify
+- Case study: https://designlanders.com/work/wondernest/
+- Summary: A kids’ nutrition brand store designed in Figma to win the trust of parents in a single scroll.
+- What we did: Full store design in Figma, desktop and mobile; Parent-first trust stack: ratings, clean-label badges, testing; Subscription-ready product page with growth-plan offer
+
+### MyoMaster
+- Niche: Supplements & Wellness
+- Type: Landing page (Shopify landing page from scratch)
+- Built with: Shopify, Replo
+- Case study: https://designlanders.com/work/myomaster/
+- Summary: A performance-recovery landing page that sells compression therapy to athletes with urgency and proof.
+- What we did: Built from scratch on Shopify; Athlete-led hero with countdown offer; Science, social proof and FAQ blocks that answer buyer objections
+
+### NUDAY
+- Niche: Supplements & Wellness
+- Type: Shopify store (Store from scratch + Figma design)
+- Built with: Figma, Shopify
+- Case study: https://designlanders.com/work/nuday/
+- Summary: A hydration and focus drink with a clinical nootropic stack, positioned against the 2 PM crash.
+- What we did: Full store design in Figma; Problem-led storytelling: why NUDAY wins, benefits bento, ingredients; Comparison and offer sections built to convert cold traffic
+
+### VITAL
+- Niche: Food & Beverage
+- Type: Shopify store (Store design and build)
+- Built with: Figma, Shopify
+- Case study: https://designlanders.com/work/vital-drinks/
+- Summary: Functional sparkling drinks backed by Harry Kane, with a bold store that matches the energy.
+- What we did: Hero and range design built around the ambassador; Trust strip and flavour-led product discovery; Story section that explains each boost in seconds
+
+### Elluma
+- Niche: Beauty, Skincare & Fragrance
+- Type: Shopify store (Shopify website built from scratch)
+- Built with: Shopify, Replo
+- Case study: https://designlanders.com/work/elluma/
+- Summary: Under-eye masks for people who want to look awake in 10 minutes, sold with soft, glowing visuals.
+- What we did: Entire Shopify website built from scratch; Benefit-first hero with review proof; Before-and-after and routine sections
+
+### Sugar Baby Skincare
+- Niche: Beauty, Skincare & Fragrance
+- Type: Landing page (Shopify landing page from scratch)
+- Built with: Shopify, Replo
+- Case study: https://designlanders.com/work/sugar-baby/
+- Summary: A seasonal sale landing page for Glow Up Pads with a free rose oil offer.
+- What we did: Built from scratch on Shopify; Offer-led buy box with subscribe-and-save; Guarantee, shipping and trust badges near the CTA
+
+### 11 Perfumes
+- Niche: Beauty, Skincare & Fragrance
+- Type: Shopify store (Store design and build)
+- Built with: Shopify
+- Case study: https://designlanders.com/work/11-perfumes/
+- Summary: A luxury fragrance store in the UAE with authenticity guarantees front and centre.
+- What we did: Luxury hero and category navigation; Authenticity, delivery and price-match trust row; Bestseller merchandising
+
+### HAY Clothing
+- Niche: Apparel & Footwear
+- Type: Shopify store (Store from scratch)
+- Built with: Shopify
+- Case study: https://designlanders.com/work/hay-clothing/
+- Summary: An Indian ethnic-wear label with a vibrant, collection-led store.
+- What we did: Store built from scratch; New-arrivals hero and featured categories; COD, dispatch and shipping trust row for Indian shoppers
+
+### SUAV
+- Niche: Apparel & Footwear
+- Type: Shopify store (Store from scratch + CRO)
+- Built with: Shopify
+- Case study: https://designlanders.com/work/suav-shoes/
+- Summary: All-day comfort shoes with a gifting-led store designed around conversion.
+- What we did: Store built from scratch with CRO baked in; Seasonal gifting hero and men’s / women’s split; Offer bar and product-page trust stack
+
+### Pixie Lane
+- Niche: Apparel & Footwear
+- Type: Landing page (Shopify landing page from scratch)
+- Built with: Shopify, Replo
+- Case study: https://designlanders.com/work/pixie-lane/
+- Summary: A landing page for sensory-friendly kids’ clothing that speaks directly to parents.
+- What we did: Built from scratch on Shopify; Parent-first messaging and comfort benefits; Guarantee and shipping reassurance by the CTA
+
+### D.Louise
+- Niche: Jewellery & Accessories
+- Type: Landing page (Bundle landing page)
+- Built with: Shopify, Replo
+- Case study: https://designlanders.com/work/d-louise/
+- Summary: A “pick any 3 for £89” waterproof jewellery bundle page for a brand worn by Molly-Mae and Rochelle Humes.
+- What we did: Bundle builder offer page; Scarcity, savings and lifetime guarantee messaging; As-seen-in press bar and review proof
+
+### Gems Mantra
+- Niche: Jewellery & Accessories
+- Type: Shopify store (Store from scratch + Figma design)
+- Built with: Figma, Shopify
+- Case study: https://designlanders.com/work/gems-mantra/
+- Summary: Certified gemstones, rudraksha and crystal jewellery with an intent-led shopping experience.
+- What we did: Full store design in Figma; “Find the bracelet that aligns with your goals” discovery; Certification and consultation trust points
+
+### Njord Gear Co.
+- Niche: Tech & Electronics
+- Type: Shopify store (Store from scratch + Figma design)
+- Built with: Figma, Shopify
+- Case study: https://designlanders.com/work/njord-gear/
+- Summary: Rugged smartwatches built for tradesmen and first responders, sold with toughness proof.
+- What we did: Full store design in Figma; Durability-led hero with offer code; Feature icons, reviews and bundle offers
+
+### Loop Earplugs
+- Niche: Tech & Electronics
+- Type: Landing page (Shopify landing page from scratch)
+- Built with: Shopify, Replo
+- Case study: https://designlanders.com/work/loop-earplugs/
+- Summary: A festival-season landing page for one of the world’s best known earplug brands.
+- What we did: Built from scratch on Shopify; Problem-aware hook for festival-goers; Product education and social proof from 100,000+ reviews
+
+### PowerPointX
+- Niche: Tech & Electronics
+- Type: Store optimisation (Website improvements)
+- Built with: Shopify
+- Case study: https://designlanders.com/work/powerpointx/
+- Summary: A digital-products store selling 7,000+ presentation templates and icons.
+- What we did: Homepage and offer updates; Clearer value proposition and category navigation; Lifetime-deal presentation
+
+### TOMO Bottle
+- Niche: Home, Lifestyle, Gifts & Pets
+- Type: Store optimisation (Store improvements + Figma design)
+- Built with: Figma, Shopify
+- Case study: https://designlanders.com/work/tomo-bottle/
+- Summary: Crystal-covered water bottles as seen on Fox News, with a glamorous store to match.
+- What we did: Store improvements designed in Figma; Comparison and press sections; CTA and trust updates across the homepage
+
+### BOLDE Bottle
+- Niche: Home, Lifestyle, Gifts & Pets
+- Type: Product page (Product page functionality)
+- Built with: Shopify, Liquid
+- Case study: https://designlanders.com/work/bolde-bottle/
+- Summary: A premium insulated shaker bottle with a feature-rich product page.
+- What we did: Custom PDP functionality: kit type, version and colour selectors; Bundle offer and sale presentation; Custom Liquid for variant logic
+
+### AutoArtory
+- Niche: Home, Lifestyle, Gifts & Pets
+- Type: Shopify store (Store from scratch + CRO)
+- Built with: Shopify
+- Case study: https://designlanders.com/work/autoartory/
+- Summary: Personalised, framed car portraits for enthusiasts, from factory to wall.
+- What we did: Store built from scratch with CRO; Personalisation flow on the product page; Gift-ready offers and trust badges
+
+### The Glitter Store
+- Niche: Home, Lifestyle, Gifts & Pets
+- Type: Shopify store (Store from scratch + Figma design)
+- Built with: Figma, Shopify
+- Case study: https://designlanders.com/work/the-glitter-store/
+- Summary: Personalised glitter prints made in London, sold as the gift that brings memories back to life.
+- What we did: Full store design in Figma; Emotional, gift-led hero; Personalisation and kit product pages
+
+### The Offline Game
+- Niche: Home, Lifestyle, Gifts & Pets
+- Type: Shopify store (Store from scratch + Figma design)
+- Built with: Figma, Shopify
+- Case study: https://designlanders.com/work/the-offline-game/
+- Summary: A bold, retro store for a game that gets people off their phones.
+- What we did: Full store design in Figma; Retro brand world across every page; Simple, fast path to purchase
+
+### Valentino Pet Paws
+- Niche: Home, Lifestyle, Gifts & Pets
+- Type: Landing page (Shopify landing page from scratch)
+- Built with: Shopify, Replo
+- Case study: https://designlanders.com/work/valentino-pet-paws/
+- Summary: An outdoor tug-pole toy landing page for high-energy and aggressive chewers.
+- What we did: Built from scratch on Shopify; Benefit list written around the dog owner’s problem; Size selector and free-shipping prompt by the CTA
+
+## Plans
+
+### Landing pages: Strategy call, Free
+- Portfolio walkthrough for your niche
+- Quick CRO review of your current page
+- A clear recommendation on what to build
+
+### Landing pages: Basic, $199
+- 8 to 9 CRO-focused sections
+- Bundle & subscription functionality
+- Cart drawer trigger code
+- 3 rounds of revisions
+- First draft in 2 to 3 days
+
+### Landing pages: Advanced, $299
+- Everything in Basic
+- Advanced CRO sections
+- Dynamic shipping date display
+- Randomised recent-purchase notifications
+- Monster Cart, Rebuy & post-purchase upsells
+- First draft in 2 to 3 days
+
+### Shopify stores: Strategy call, Free
+- Portfolio walkthrough for your niche
+- Quick CRO review of your store
+- A clear recommendation on what to build
+
+### Shopify stores: Store CRO revamp, $999
+- Homepage redesign with CRO-focused sections
+- Product page upgrade: sticky add to cart, trust badges, upsells & cross-sells
+- Cart drawer with bundle functionality
+- Responsive and mobile fixes
+- One high-converting PDP built on CRO best practice
+
+### Shopify stores: Store from scratch, $1,999
+- Everything in Store CRO revamp
+- Full store setup with products and collections
+- Homepage, product and collection page design
+- Checkout optimisation (Shopify Plus)
+- High-performing CRO apps installed and configured
+- 3 landing pages: offer, sales and listicle
+
+## Process
+
+1. Free strategy call: A 30 minute call. We look at your store, your traffic and your offer, show relevant work from your niche, and recommend the right plan.
+2. CRO wireframe & design: We map the page section by section around your buyer’s objections, then design it in your brand. AI speeds up the research, people make the calls.
+3. Build, QA & launch: Built on Shopify, tested on real devices, checked for speed. First draft lands in 2 to 3 days.
+4. Revise until it’s right: Rounds of revisions are included. You launch when you are proud of it, and we stay on WhatsApp for what comes next.
+
+## How DesignLanders compares
+
+- DesignLanders: AI-accelerated research, copy and QA, led by a senior designer (other agencies: weeks of manual research and drafts)
+- DesignLanders: Replies within hours on WhatsApp, Slack or email (other agencies: replies take days, through an account manager)
+- DesignLanders: First draft in 2 to 3 days (other agencies: first draft in 3 to 6 weeks)
+- DesignLanders: Modern, on-brand design built for 2027 shoppers (other agencies: template layouts that look like every other store)
+- DesignLanders: CRO built into every section from day one (other agencies: cro added later, if at all)
+- DesignLanders: The founder works on your project directly (other agencies: a junior team you never meet)
+- DesignLanders: Fixed price agreed before we start, from $199 (other agencies: retainers and surprise invoices)
+
+## FAQ
+
+### What does DesignLanders do?
+DesignLanders is a Shopify design and development studio founded by Sudhanshu Batra. We design and build high-converting Shopify landing pages, full Shopify stores, and CRO revamps for direct-to-consumer brands.
+
+### How much does a Shopify landing page cost?
+A landing page starts at $199 for the Basic plan (8 to 9 CRO sections, bundles and subscriptions, 3 revision rounds). The Advanced plan is $299 and adds advanced CRO sections and upsell integrations. A full store CRO revamp is $999 and a store built from scratch is $1,999.
+
+### How long does a landing page take?
+The first draft of a Basic or Advanced landing page arrives in 2 to 3 days. Store projects are scoped on the strategy call.
+
+### Do you build with native Shopify or a page builder?
+Both. We build native Shopify sections with custom Liquid, and when a page builder suits your team better we use Replo (Sudhanshu is a certified Replo developer). We recommend whatever is fastest for your team to edit and best for page speed.
+
+### Do I need Figma designs before we start?
+No. We can design the page from scratch in Figma using CRO best practice and your brand guidelines, or build from designs you already have.
+
+### How do you use AI in your work?
+We use AI tools such as Claude, ChatGPT and Manus to speed up research, copy drafts, custom code and QA, and Intelligems to A/B test what we ship. Every design and conversion decision is still made by a senior designer, so you get faster delivery without generic work.
+
+### Which niches do you work with?
+Almost every DTC category. Supplements, food and drink, beauty, fashion, jewellery, tech, home, pets, baby, gaming, automotive, gifting and more. If you sell online, chances are we have already built for a brand like yours. Browse the Work page to see featured projects by niche.
+
+### Do you work with new brands?
+Yes. We work with brands launching their first store as well as established brands doing $50k+ a month that want to lift conversion rate and average order value.
+
+### How do we communicate during the project?
+On WhatsApp, Slack or email, whichever suits you. We aim to reply within hours, and we work around your time zone.
+
+### Who is Sudhanshu Batra?
+Sudhanshu Batra is the founder and CEO of DesignLanders. He has spent 9+ years designing and building for the web, including nearly six years as Lead Web Designer at Etraffic Webexpert and Shopify development at Distacart, and has built 500+ websites. He is a certified Replo developer and a Top Rated freelancer on Upwork with a 100% job success score, and he personally oversees every project.
+
+## Featured niches (examples; DesignLanders works across almost every DTC category)
+
+- Supplements & Wellness: Compliant, trust-heavy pages that explain the science simply and handle every “does it work?” objection.
+- Food & Beverage: Bold, appetite-first design with flavour pickers, bundles and subscriptions that lift repeat orders.
+- Beauty, Skincare & Fragrance: Before-and-after storytelling, ingredient education and social proof that turns browsers into believers.
+- Apparel & Footwear: Collection-led stores with size confidence, fast filtering and lookbooks that sell the outfit, not just the item.
+- Jewellery & Accessories: Premium, detail-rich product pages and bundle offers that raise average order value.
+- Tech & Electronics: Spec-heavy products made easy to understand, with comparison tables and durability proof that close the sale.
+- Home, Lifestyle, Gifts & Pets: Personalised products, gifting and pet brands with emotional storytelling and frictionless customisation.
+
+## Contact
+
+- WhatsApp: +91 98122 33237 (https://wa.me/919812233237)
+- Email: sudhanshubatra.designer@gmail.com
+- Book a call: https://calendly.com/sudhanshubatra-designer/quick-meeting
+- Founder LinkedIn: https://www.linkedin.com/in/sudhanshubatra/
